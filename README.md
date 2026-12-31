@@ -42,7 +42,7 @@ When you use it, Claude reads the parts of your Kindclerk account that your requ
 
 The connection never returns saved payment or bank details, passwords, channel access keys, or chats that you marked as personal. A chat or a knowledge item can still contain such details if someone wrote them there.
 
-Read the [privacy policy](https://kindclerk.com/privacy). To stop access, disconnect Kindclerk in Claude.
+Read [how the plugin handles data](https://github.com/ShashindaE/kindclerk-claude-plugin/blob/main/PRIVACY.md) and Kindclerk's [privacy policy](https://kindclerk.com/privacy). To stop access, disconnect Kindclerk in Claude.
 
 ## Help
 

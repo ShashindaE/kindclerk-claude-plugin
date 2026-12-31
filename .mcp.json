@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kindclerk": {
+      "type": "http",
+      "url": "https://api.kindclerk.com/mcp"
+    }
+  }
+}

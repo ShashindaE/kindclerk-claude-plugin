@@ -1,0 +1,15 @@
+{
+  "name": "kindclerk",
+  "description": "Kindclerk's plugin for Claude.",
+  "owner": {
+    "name": "Kindclerk",
+    "email": "support@kindclerk.com"
+  },
+  "plugins": [
+    {
+      "name": "kindclerk",
+      "source": "./",
+      "description": "Run your Kindclerk assistant from Claude: set up agents, keep the knowledge base current, answer customer chats, and prepare WhatsApp campaigns as drafts."
+    }
+  ]
+}

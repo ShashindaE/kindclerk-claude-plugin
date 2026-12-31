@@ -1,0 +1,20 @@
+{
+  "name": "kindclerk",
+  "displayName": "Kindclerk",
+  "version": "1.0.0",
+  "description": "Run your Kindclerk assistant from Claude: set up agents, keep the knowledge base current, answer customer chats, and prepare WhatsApp campaigns as drafts.",
+  "author": {
+    "name": "Kindclerk",
+    "url": "https://kindclerk.com"
+  },
+  "homepage": "https://kindclerk.com/docs",
+  "license": "MIT",
+  "keywords": [
+    "whatsapp",
+    "customer-service",
+    "messaging",
+    "campaigns"
+  ],
+  "privacyPolicyUrl": "https://kindclerk.com/privacy",
+  "repository": "https://github.com/ShashindaE/kindclerk-claude-plugin"
+}
